@@ -41,13 +41,13 @@ a{color:inherit}
 a:focus-visible,button:focus-visible{outline:2.5px dashed #2456a6; outline-offset:3px; border-radius:8px}
 
 /* ── fonts by language ── */
-body.lang-ar .hand{font-family:'Kalam',cursive; font-weight:400}
+body.lang-ar .hand{font-family:'Caveat','Aref Ruqaa','Segoe UI',Tahoma,sans-serif; font-weight:400}
 body.lang-en .hand{font-family:'Caveat',cursive; font-weight:600}
 .hand{line-height:1.75}
 body.lang-en .hand{line-height:1.42}
 body.lang-ar .typed{font-family:'IBM Plex Sans Arabic',sans-serif; font-weight:500}
 body.lang-en .typed{font-family:'Special Elite',monospace; letter-spacing:.03em}
-body.lang-ar .stamp{font-family:'Kalam',cursive; font-weight:700}
+body.lang-ar .stamp{font-family:'Aref Ruqaa','Segoe UI',Tahoma,sans-serif; font-weight:700}
 body.lang-en .stamp{font-family:'Stardos Stencil',cursive}
 
 /* ── wood frame + cork ── */
@@ -86,7 +86,7 @@ body.lang-en .stamp{font-family:'Stardos Stencil',cursive}
     repeating-radial-gradient(circle at 15% 80%, rgba(122,79,40,.10) 0 2.2px, transparent 2.2px 9px),
     var(--cork);
 }
-#threads{position:absolute; inset:0; z-index:4; pointer-events:none; overflow:visible}
+#threads{position:absolute; inset:0; z-index:1; pointer-events:none; overflow:visible}
 
 /* ── pins ── */
 .pin{
@@ -416,7 +416,7 @@ body.lang-en .hero-name{font-size:clamp(3.2rem,7.5vw,5.3rem); line-height:1.05}
 .doodle-arrow{position:absolute; top:-44px; inset-inline-end:30px; width:80px;
   color:rgba(43,43,51,.55); transform:rotate(-6deg)}
 
-.board-foot{text-align:center}
+.board-foot{text-align:center; position:relative; z-index:2}
 
 /* ── responsive ── */
 @media (max-width:1000px){
