@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محمود عاطف · لوحة القضايا — IT Support × Web Developer</title>
+<meta name="description" content="محمود عاطف — دعم فني ومطوّر ويب. لوحة قضايا محلولة: مشاريع، مهارات، وطرق تواصل. | Mahmoud Atef — IT Support & Web Developer portfolio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='24' r='14' fill='%23c0392b'/%3E%3Crect x='29' y='30' width='6' height='26' rx='3' fill='%236d4c2f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@500;600;700&family=Special+Elite&family=Stardos+Stencil:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="lang-ar">
+
+<div class="frame">
+  <span class="screw s-tl"></span><span class="screw s-tr"></span>
+  <span class="screw s-bl"></span><span class="screw s-br"></span>
+
+  <main class="board" id="board">
+    <svg id="threads" aria-hidden="true"></svg>
+
+    <!-- ═══════════ رأس اللوحة ═══════════ -->
+    <header class="cluster cluster-head">
+      <div class="tape tape-head">
+        <span class="typed" data-i18n="head.tape">بورتفوليو</span>
+        <span class="typed tape-sub">the case board · 2026</span>
+      </div>
+      <div class="head-side">
+        <div class="hint-note typed" data-i18n="head.hint">امسك الدبوس واسحب أي كارت</div>
+        <button id="langToggle" class="lang-tab hand" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </header>
+
+    <!-- ═══════════ البطل + التيكيت ═══════════ -->
+    <section class="cluster cluster-hero">
+      <article class="card hero-card" data-reveal style="--rot:-1.2deg">
+        <span class="pin" data-pin aria-hidden="true"></span>
+        <div class="v4-tag typed">portfolio v4 · the case board · 2026</div>
+        <h1 class="hand hero-name" data-i18n="hero.name">محمود عاطف</h1>
+        <div class="role typed">IT SUPPORT × WEB DEVELOPER</div>
+        <p class="hand tagline" data-i18n="hero.tagline">مش مجرد تنفيذ تكت. كل مشروع بيبدأ بسؤال واحد: «إيه المشكلة الحقيقية؟» — وبعدها بس بييجي الكود.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary hand" href="#cases" data-i18n="hero.btn1">شوف المشاريع ↓</a>
+          <a class="btn hand" href="https://wa.me/201224552685" target="_blank" rel="noopener" data-i18n="hero.btn2">ابدأ مشروعك ↗</a>
+        </div>
+        <div class="stamp stamp-available" data-stamp style="--srot:-8deg" data-i18n="hero.stamp">متاح لمشاريع جديدة</div>
+      </article>
+
+      <div class="hero-side">
+        <div class="stats">
+          <div class="stat paper" data-reveal style="--rot:1.6deg">
+            <span class="tally" aria-hidden="true"><i></i><i></i></span>
+            <span class="stat-label hand" data-i18n="stat.years">سنتان دعم فني</span>
+          </div>
+          <div class="stat paper" data-reveal style="--rot:-2deg">
+            <span class="tally" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="stat-label hand" data-i18n="stat.projects">مشاريع وتجارب من الصفر</span>
+          </div>
+          <div class="stat paper" data-reveal style="--rot:2.2deg">
+            <span class="mini-stamp">100%</span>
+            <span class="stat-label hand" data-i18n="stat.commit">التزام بالتسليم</span>
+          </div>
+        </div>
+
+        <article class="receipt" id="receipt" data-reveal style="--rot:2.4deg">
+          <span class="pin" id="pin-receipt" data-pin aria-hidden="true"></span>
+          <div class="receipt-head typed">IT SUPPORT · SERVICE LOG</div>
+          <div class="receipt-line hand" data-i18n="rcpt.exp">خبرة ميدانية: سنتان</div>
+          <ul class="receipt-items">
+            <li><span class="typed">Troubleshooting</span><span class="hand" data-i18n="rcpt.i1">استكشاف أعطال</span><span class="tick hand">✓</span></li>
+            <li><span class="typed">Windows</span><span class="hand" data-i18n="rcpt.i2">ويندوز</span><span class="tick hand">✓</span></li>
+            <li><span class="typed">Networks</span><span class="hand" data-i18n="rcpt.i3">شبكات</span><span class="tick hand">✓</span></li>
+            <li><span class="typed">Hardware</span><span class="hand" data-i18n="rcpt.i4">هاردوير</span><span class="tick hand">✓</span></li>
+          </ul>
+          <div class="receipt-status typed">STATUS: SOLVED</div>
+          <div class="barcode" aria-hidden="true"></div>
+          <div class="receipt-foot hand" data-i18n="rcpt.keep">احتفظ بالتيكيت</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════ عني ═══════════ -->
+    <section class="cluster cluster-about" id="about">
+      <div class="sec-label" data-reveal>
+        <span class="typed sec-no">01 · ABOUT</span>
+        <span class="hand sec-title" data-i18n="about.label">عني بالمختصر</span>
+      </div>
+      <div class="stickies">
+        <article class="sticky sticky-yellow" data-reveal style="--rot:-2.4deg">
+          <span class="tape tape-mini" aria-hidden="true"></span>
+          <h3 class="typed sticky-title">PROBLEM SOLVING</h3>
+          <p class="hand" data-i18n="about.solv">بفكك كل مشكلة معقدة لخطوات صغيرة قابلة للتنفيذ والقياس، بدل ما أقفز على أول حل يظهر.</p>
+        </article>
+        <article class="sticky sticky-mint" data-reveal style="--rot:1.8deg">
+          <h3 class="typed sticky-title">CRITICAL THINKING</h3>
+          <p class="hand" data-i18n="about.think">بتقييم كل قرار من زوايا متعددة قبل ما ألتزم بيه.</p>
+        </article>
+        <article class="note-slip hand" data-reveal style="--rot:-1deg" data-i18n="about.extra">الشغل في الدعم الفني علّمني إن المشكلة لازم تتحل كل يوم — والكود بقى أقوى أدواتي في ده.</article>
+      </div>
+    </section>
+
+    <!-- ═══════════ الأدوات ═══════════ -->
+    <section class="cluster cluster-skills" id="skills">
+      <div class="sec-label" data-reveal>
+        <span class="typed sec-no">TOOLKIT</span>
+        <span class="hand sec-title" data-i18n="skills.label">الأدوات اللي بشتغل بيها</span>
+      </div>
+      <div class="tags">
+        <article class="tag" data-reveal style="--rot:-3deg"><span class="pin" id="pin-solv" data-pin aria-hidden="true"></span><span class="tag-name typed">Problem Solving</span></article>
+        <article class="tag" data-reveal style="--rot:2deg"><span class="pin" data-pin aria-hidden="true"></span><span class="tag-name typed">JavaScript</span></article>
+        <article class="tag" data-reveal style="--rot:-1.5deg"><span class="pin" id="pin-react" data-pin aria-hidden="true"></span><span class="tag-name typed">React</span></article>
+        <article class="tag" data-reveal style="--rot:2.6deg"><span class="pin" id="pin-node" data-pin aria-hidden="true"></span><span class="tag-name typed">Node.js</span></article>
+        <article class="tag" data-reveal style="--rot:-2deg"><span class="pin" id="pin-api" data-pin aria-hidden="true"></span><span class="tag-name typed">APIs</span></article>
+        <article class="tag" data-reveal style="--rot:1.4deg"><span class="pin" id="pin-cf" data-pin aria-hidden="true"></span><span class="tag-name typed">Cloudflare Workers</span></article>
+        <article class="tag" data-reveal style="--rot:-2.6deg"><span class="pin" id="pin-sql" data-pin aria-hidden="true"></span><span class="tag-name typed">SQL</span></article>
+        <article class="tag" data-reveal style="--rot:3deg"><span class="pin" id="pin-web" data-pin aria-hidden="true"></span><span class="tag-name typed">Websites</span></article>
+      </div>
+    </section>
+
+    <!-- ═══════════ القضايا ═══════════ -->
+    <section class="cluster cluster-projects" id="cases">
+      <div class="sec-label" data-reveal>
+        <span class="typed sec-no">02 · CASE FILES</span>
+        <span class="hand sec-title" data-i18n="cases.label">القضايا المحلولة</span>
+      </div>
+
+      <div class="cases-grid">
+
+        <article class="polaroid" id="proj1" data-reveal style="--rot:-1.6deg">
+          <span class="pin" id="pin-proj1" data-pin aria-hidden="true"></span>
+          <a class="live-badge hand" id="pin-live" href="https://abu-bakr-english.abwrabhmhmwd180.workers.dev/" target="_blank" rel="noopener">
+            <span class="live-dot" aria-hidden="true"></span>LIVE ↗ <span data-i18n="cases.live">زيارة الموقع</span>
+          </a>
+          <div class="photo">
+            <div class="browser-doodle">
+              <div class="bd-chrome"><span class="bd-dot"></span><span class="bd-dot"></span><span class="bd-dot"></span><span class="bd-url typed">abu-bakr-english</span></div>
+              <img class="bd-shot" src="img/abu-bakr-english.jpg" alt="" width="900" height="525" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="caption">
+            <span class="hand cap-title" data-i18n="cases.p1.title">منصة كوتش لغة إنجليزية</span>
+            <span class="typed cap-meta">web platform · education</span>
+          </div>
+          <div class="stamp stamp-closed" data-stamp style="--srot:7deg" data-i18n="cases.stamp">تم الحل</div>
+          <ul class="case-notes hand">
+            <li data-i18n="cases.p1.b1">موقع تعليمي كامل لمدرّب معتمد من Cambridge DELTA وكورسات لطلاب من 8 دول</li>
+            <li data-i18n="cases.p1.b2">واجهة عربي / إنجليزي قابلة للتبديل</li>
+            <li data-i18n="cases.p1.b3">نظام باقات A1→B2 بأسعار وتفاصيل ديناميكية</li>
+            <li data-i18n="cases.p1.b4">شهادات ونتائج طلاب حقيقية + حجز حصة عبر واتساب</li>
+            <li data-i18n="cases.p1.b5">منشور وشغّال على Cloudflare Workers</li>
+          </ul>
+        </article>
+
+        <article class="polaroid" id="proj2" data-reveal style="--rot:1.9deg">
+          <span class="pin" id="pin-proj2" data-pin aria-hidden="true"></span>
+          <a class="live-badge hand" id="pin-live2" href="https://massoud-portfolio.pages.dev/" target="_blank" rel="noopener">
+            <span class="live-dot" aria-hidden="true"></span>LIVE ↗ <span data-i18n="cases.live">زيارة الموقع</span>
+          </a>
+          <div class="photo">
+            <div class="browser-doodle">
+              <div class="bd-chrome"><span class="bd-dot"></span><span class="bd-dot"></span><span class="bd-dot"></span><span class="bd-url typed">massoud-portfolio.pages.dev</span></div>
+              <img class="bd-shot" src="img/massoud-portfolio.jpg" alt="" width="900" height="525" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="caption">
+            <span class="hand cap-title" data-i18n="cases.p2.title">موقع مدرّب IELTS — أحمد مسعود</span>
+            <span class="typed cap-meta">ielts coaching · react spa</span>
+          </div>
+          <div class="stamp stamp-closed" data-stamp style="--srot:6deg" data-i18n="cases.stamp">تم الحل</div>
+          <ul class="case-notes hand">
+            <li data-i18n="cases.p2.b1">موقع مدرّب IELTS معتمد: Academic و General Training + تدريب محادثة وكتابة</li>
+            <li data-i18n="cases.p2.b2">أقسام Home · About · IELTS · Programs · Results · Resources · Contact</li>
+            <li data-i18n="cases.p2.b3">تبويبات تفاعلية للمهارات الأربع + باني خطة دراسية مخصصة</li>
+            <li data-i18n="cases.p2.b4">قسم نتائج طلاب حقيقي: Overall 7.0 / 7.5 مع لقطات شهادة رسمية</li>
+            <li data-i18n="cases.p2.b5">مكتبة موارد (IELTS · Grammar · Vocabulary · Speaking) + حجز واتساب ونموذج تواصل</li>
+            <li data-i18n="cases.p2.b6">تصميم داكن تحريري + SEO بـ JSON-LD، ومنشور على Cloudflare Pages</li>
+          </ul>
+        </article>
+
+        <article class="polaroid" id="proj3" data-reveal style="--rot:-2.2deg">
+          <span class="pin" id="pin-proj3" data-pin aria-hidden="true"></span>
+          <a class="live-badge hand" id="pin-live3" href="https://my-english-book.pages.dev/" target="_blank" rel="noopener">
+            <span class="live-dot" aria-hidden="true"></span>LIVE ↗ <span data-i18n="cases.live">زيارة الموقع</span>
+          </a>
+          <div class="photo">
+            <div class="browser-doodle">
+              <div class="bd-chrome"><span class="bd-dot"></span><span class="bd-dot"></span><span class="bd-dot"></span><span class="bd-url typed">my-english-book.pages.dev</span></div>
+              <img class="bd-shot" src="img/my-english-book.jpg" alt="" width="900" height="525" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="caption">
+            <span class="hand cap-title" data-i18n="cases.p3.title">رفيق كورس Speakout A2</span>
+            <span class="typed cap-meta">course companion · react + tailwind</span>
+          </div>
+          <div class="stamp stamp-closed" data-stamp style="--srot:8deg" data-i18n="cases.stamp">تم الحل</div>
+          <ul class="case-notes hand">
+            <li data-i18n="cases.p3.b1">رفيق دراسي لكورس Speakout A2 — النسخة الثالثة (Pearson / BBC Studios)</li>
+            <li data-i18n="cases.p3.b2">كل وحدة مقسّمة: Grammar · Vocabulary · Pronunciation · Skills مع صوت</li>
+            <li data-i18n="cases.p3.b3">تمارين واختبارات بتصحيح فوري + حفظ التقدّم والسلاسل في المتصفح</li>
+            <li data-i18n="cases.p3.b4">قسم مراجعة شامل للكورس كله + لوحة متابعة يومية</li>
+            <li data-i18n="cases.p3.b5">تصدير ومشاركة بطاقة إنجاز صورة PNG + وضع ليلي ودعم RTL</li>
+            <li data-i18n="cases.p3.b6">تطبيق React + Tailwind ثابت على Cloudflare Pages — سريع وبلا سيرفر</li>
+          </ul>
+        </article>
+
+        <div class="case-slots">
+          <article class="case-slot" id="case4" data-reveal style="--rot:2deg">
+            <span class="pin" id="pin-case4" data-pin aria-hidden="true"></span>
+            <span class="typed slot-no">CASE #004</span>
+            <span class="hand slot-title" data-i18n="cases.s4">قريبًا</span>
+            <span class="typed slot-status">COMING SOON</span>
+            <span class="hand slot-note" data-i18n="cases.slot">هنا هيتثبّت مشروع جديد</span>
+          </article>
+
+          <article class="case-slot case-slot-open" id="case5" data-reveal style="--rot:-2.6deg">
+            <span class="pin" id="pin-case5" data-pin aria-hidden="true"></span>
+            <span class="typed slot-no">CASE #005</span>
+            <span class="hand slot-title" data-i18n="cases.s5"> مشروعك؟</span>
+            <span class="typed slot-status">YOUR TURN</span>
+            <a class="slot-cta hand" href="https://wa.me/201224552685" target="_blank" rel="noopener" data-i18n="cases.s5btn">اقترح مشروعك ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ تواصل ═══════════ -->
+    <section class="cluster cluster-contact" id="contact">
+      <div class="sec-label" data-reveal>
+        <span class="typed sec-no">03 · SAY HI</span>
+        <span class="hand sec-title" data-i18n="contact.label">قول أهو</span>
+      </div>
+
+      <div class="contact-grid">
+        <article class="envelope-card" data-reveal style="--rot:-1.4deg">
+          <span class="pin" id="pin-envelope" data-pin aria-hidden="true"></span>
+          <div class="postage" aria-hidden="true"><span class="typed">PT · 4</span></div>
+          <span class="hand env-label" data-i18n="contact.mail">ابعتلي إيميل على</span>
+          <a class="typed env-mail" dir="ltr" href="mailto:abwrabhmhmwd180@gmail.com">abwrabhmhmwd180@gmail.com</a>
+          <div class="env-lines" aria-hidden="true"></div>
+        </article>
+
+        <a class="sticky sticky-pink wa-card" data-reveal style="--rot:1.6deg" href="https://wa.me/201224552685" target="_blank" rel="noopener">
+          <svg class="soc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c.4 2.5 2.5 4.6 5 5l1-1.5 2 1c-.3 1.6-1.7 2.3-3.2 1.9-3.4-.9-6.2-3.7-7-7-.3-1.5.5-2.8 2-3l1 2-1.3 1.1"/></svg>
+          <span class="hand" data-i18n="contact.wa">واتساب — أسرع رد</span>
+          <span class="typed ltr" dir="ltr">+20 122 455 2685</span>
+        </a>
+
+        <div class="socials" data-reveal>
+          <a class="soc-tag" href="https://github.com/makahsg94" target="_blank" rel="noopener" style="--rot:-2deg">
+            <svg class="soc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-5-2-7-2m14 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 4.5-1.4 4.5-5a4 4 0 0 0-1-2.7 3.7 3.7 0 0 0-.1-2.7s-1.1-.3-3.5 1.3a9.5 9.5 0 0 0-5 0C7.5 3.8 6.4 4.1 6.4 4.1a3.7 3.7 0 0 0-.1 2.7 4 4 0 0 0-1 2.8c0 3.6 1.7 4.7 4.5 5-.6.6-.6 1.2-.5 2V22"/></svg>
+            <span class="typed">GitHub</span>
+          </a>
+          <a class="soc-tag" href="https://www.facebook.com/mahmoud.atef.239821" target="_blank" rel="noopener" style="--rot:1.6deg">
+            <svg class="soc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            <span class="typed">Facebook</span>
+          </a>
+          <a class="soc-tag" href="https://www.instagram.com/mhmwdabwrabh03/" target="_blank" rel="noopener" style="--rot:-1.2deg">
+            <svg class="soc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>
+            <span class="typed">Instagram</span>
+          </a>
+        </div>
+
+        <article class="torn-cta" data-reveal style="--rot:1deg">
+          <span class="tape" aria-hidden="true"></span>
+          <p class="hand" data-i18n="contact.cta">جاهز نشتغل على مشروعك؟ ابعتلي تفاصيل الفكرة، ونشوف مع بعض إزاي تتحول لمنتج شغّال.</p>
+          <a class="btn btn-primary hand" href="https://wa.me/201224552685" target="_blank" rel="noopener" data-i18n="contact.btn">ابدأ الحوار ↗</a>
+          <svg class="doodle-arrow" viewBox="0 0 90 60" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 8 C 30 50, 55 55, 84 40"/><path d="M70 44 l14 -4 -6 -12"/></svg>
+        </article>
+      </div>
+    </section>
+
+    <footer class="board-foot">
+      <div class="tape tape-foot"><span class="hand" data-i18n="foot.tape">محمود عاطف · لوحة القضايا · © 2026 — مشكلة ← كود ← تسليم</span></div>
+    </footer>
+  </main>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
