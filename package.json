@@ -1,0 +1,14 @@
+{
+  "name": "my-portofolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mahmoud Atef — IT Support × Web Developer portfolio. Static site on a corkboard.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "deploy": "npm run build && wrangler deploy",
+    "dev": "node scripts/serve.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
