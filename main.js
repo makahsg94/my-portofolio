@@ -73,6 +73,8 @@ const I18N = {
                 en:'Two years of field IT support: troubleshooting, Windows, networks, hardware. That job taught me problems get solved every day — and code became my strongest tool.' },
   'about.p2': { ar:'بفكك كل مشكلة معقدة لخطوات صغيرة قابلة للتنفيذ والقياس، وبتقييم كل قرار من زوايا متعددة قبل ما ألتزم بيه.',
                 en:'I break every complex problem into small, measurable steps, and weigh each decision from several angles before committing.' },
+  'about.p3': { ar:'وعلى مدار الشغل ده بصمّم وبطوّر مواقع ويب كاملة من الفكرة للنشر: واجهات سريعة، متجاوبة، وشكلها يليق بالبراند — زي اللي شايفه هنا بالظبط. سلّمت مواقع لعملاء في مجالات مختلفة: جيم، عيادة أسنان، وتعليم.',
+                en:'Along the way I have been designing and building complete websites, from idea to launch: fast, responsive interfaces that do the brand justice — like the one you are looking at. I have shipped sites for clients across fields: a gym, a dental clinic, and education.' },
   'skills.title': { ar:'عدّة الشغل', en:'Toolbox' },
   'skills.ps':  { ar:'حلّ المشاكل', en:'Problem Solving' },
   'skills.web': { ar:'مواقع ويب', en:'Websites' },
