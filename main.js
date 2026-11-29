@@ -1,4 +1,4 @@
-/* ═══ portfolio v9 — i18n · reveal ═══ */
+/* ═══ portfolio v10 "bento" — i18n · reveal · nav ═══ */
 const I18N = {
   'skip':        { ar:'تخطَّ إلى المشاريع', en:'Skip to work' },
   'brand':       { ar:'محمود عاطف', en:'Mahmoud Atef' },
@@ -13,10 +13,10 @@ const I18N = {
                    en:'I’m Mahmoud Atef, a web developer. My background is field IT support — so I get the real problem first, and ship fast, polished work from idea to launch.' },
   'hero.cta1':   { ar:'شوف المشاريع', en:'See the work' },
   'hero.cta2':   { ar:'كلمّني واتساب', en:'WhatsApp me' },
-  'stat.years':    { ar:'سنين خبرة في الدعم الفني', en:'years of IT support experience' },
-  'stat.projects': { ar:'مشاريع ويب مسلّمة من الصفر', en:'web projects shipped from scratch' },
-  'stat.countries':{ ar:'دول بيستخدم فيها طلاب شغلي', en:'countries where students use my work' },
-  'stat.commit':   { ar:'التزام بالتسليم في المعاد', en:'on-time delivery commitment' },
+  'stat.years':    { ar:'سنين خبرة', en:'years of experience' },
+  'stat.projects': { ar:'مشاريع مسلّمة', en:'projects shipped' },
+  'stat.countries':{ ar:'دول وصلها الشغل', en:'countries reached' },
+  'stat.commit':   { ar:'تسليم في المعاد', en:'on-time delivery' },
   'work.kicker': { ar:'SELECTED WORK', en:'SELECTED WORK' },
   'work.title':  { ar:'مشاريع مختارة', en:'Selected work' },
   'work.sub':    { ar:'شغل حقيقي لعملاء حقيقيين — نتائج ممكن تتقاس.', en:'Real work for real clients — results you can measure.' },
@@ -113,3 +113,9 @@ const io = new IntersectionObserver(entries => {
   }
 }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
 document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+/* ── floating nav: shadow on scroll ── */
+const navfloat = document.getElementById('navfloat');
+function onScroll(){ navfloat.classList.toggle('scrolled', window.scrollY > 24); }
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
