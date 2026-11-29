@@ -1,4 +1,4 @@
-/* ═══ portfolio v10 "bento" — i18n · reveal · nav ═══ */
+/* ═══ portfolio v11 "motion" — i18n · reveal · nav · cursor · live preview ═══ */
 const I18N = {
   'skip':        { ar:'تخطَّ إلى المشاريع', en:'Skip to work' },
   'brand':       { ar:'محمود عاطف', en:'Mahmoud Atef' },
@@ -21,6 +21,8 @@ const I18N = {
   'work.title':  { ar:'مشاريع مختارة', en:'Selected work' },
   'work.sub':    { ar:'شغل حقيقي لعملاء حقيقيين — نتائج ممكن تتقاس.', en:'Real work for real clients — results you can measure.' },
   'work.visit':  { ar:'زيارة الموقع', en:'Visit site' },
+  'work.hint':   { ar:'مرّر على أي مشروع لتشوف معاينة حية ↖', en:'Hover any project for a live preview ↗' },
+  'strip':       { ar:'من الفكرة للنشر · مواقع سريعة · نتائج حقيقية · SEO مظبوط ·', en:'IDEA TO LAUNCH · FAST SITES · REAL RESULTS · SOLID SEO ·' },
   'work.yours':    { ar:'مشروعك الجاي؟', en:'Your project next?' },
   'work.yoursSub': { ar:'احكيلي عن الفكرة، وأنا أظبط الباقي.', en:'Tell me the idea — I’ll handle the rest.' },
   'work.yoursCta': { ar:'ابدأ المحادثة ↗', en:'Start the conversation ↗' },
@@ -119,3 +121,36 @@ const navfloat = document.getElementById('navfloat');
 function onScroll(){ navfloat.classList.toggle('scrolled', window.scrollY > 24); }
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
+
+/* ── custom cursor + live hover preview (fine pointers only) ── */
+if (window.matchMedia('(pointer:fine)').matches) {
+  const dot = document.querySelector('.cur-dot');
+  const ring = document.querySelector('.cur-ring');
+  const pview = document.getElementById('pview');
+  const pviewImg = document.getElementById('pviewImg');
+  const pviewUrl = document.getElementById('pviewUrl');
+  let mx = -100, my = -100, rx = -100, ry = -100, px = 0, py = 0;
+  window.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; }, { passive: true });
+  (function loop(){
+    rx += (mx - rx) * 0.16;
+    ry += (my - ry) * 0.16;
+    px += (mx - px) * 0.12;
+    py += (my - py) * 0.12;
+    dot.style.transform = 'translate(' + mx + 'px,' + my + 'px)';
+    ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px)';
+    pview.style.transform = 'translate(' + (px + 28) + 'px,' + (py - 40) + 'px)' + (pview.classList.contains('show') ? ' scale(1)' : ' scale(.85)');
+    requestAnimationFrame(loop);
+  })();
+  document.querySelectorAll('a, button').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('big'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('big'));
+  });
+  document.querySelectorAll('.prow[data-preview]').forEach(row => {
+    row.addEventListener('pointerenter', () => {
+      pviewImg.src = row.getAttribute('data-preview');
+      pviewUrl.textContent = row.getAttribute('data-site');
+      pview.classList.add('show');
+    });
+    row.addEventListener('pointerleave', () => pview.classList.remove('show'));
+  });
+}
