@@ -113,7 +113,7 @@ main{max-width:100%;margin:0 auto}
 .hscroll{overflow:hidden;direction:ltr}
 html[dir="rtl"] .hpanel{direction:rtl}
 html[dir="ltr"] .hpanel{direction:ltr}
-.htrack{display:flex;gap:clamp(1.5rem,3vw,3rem);padding:1rem clamp(1.1rem,4vw,4rem) 3rem;width:max-content}
+.htrack{display:flex;gap:clamp(1.5rem,3vw,3rem);padding:5.5rem clamp(1.1rem,4vw,4rem) 3rem;width:max-content;align-items:center;min-height:100vh}
 .hpanel{
   width:min(76vw,860px);flex-shrink:0;
   background:#ffffffc4;border:1px solid var(--line);border-radius:24px;
@@ -190,7 +190,7 @@ html[dir="ltr"] .hpanel{direction:ltr}
   .steps{grid-template-columns:1fr}
   .about-grid{grid-template-columns:1fr}
   .hero{min-height:auto}
-  .htrack{flex-direction:column;width:auto;padding-inline:clamp(1.1rem,4vw,2.5rem)}
+  .htrack{flex-direction:column;width:auto;min-height:0;padding:1rem clamp(1.1rem,4vw,2.5rem) 2rem}
   .hpanel{width:100%}
   .work-hint{display:none}
 }
