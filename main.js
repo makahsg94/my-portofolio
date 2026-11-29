@@ -83,6 +83,11 @@ const I18N = {
   'cases.p5.b4': { ar:'تصميم فاتح مميز بألوان هوية العيادة، بعيد عن شكل القوالب الجاهزة',
                    en:'Distinctive light design in the clinic\u2019s brand colors, no template look' },
   'cases.p5.b5': { ar:'منشور على Cloudflare Pages', en:'Live on Cloudflare Pages' },
+  'cases.p1.alt': { ar:'لقطة من موقع منصة كوتش اللغة الإنجليزية', en:'Screenshot of the English coaching platform' },
+  'cases.p2.alt': { ar:'لقطة من موقع مدرّب IELTS أحمد مسعود', en:'Screenshot of the Ahmed Massoud IELTS coach site' },
+  'cases.p3.alt': { ar:'لقطة من تطبيق رفيق كورس Speakout A2', en:'Screenshot of the Speakout A2 course companion app' },
+  'cases.p4.alt': { ar:'لقطة من موقع جيم Pharaohs GYM', en:'Screenshot of the Pharaohs GYM website' },
+  'cases.p5.alt': { ar:'لقطة من موقع مركز كيور للأسنان', en:'Screenshot of the Cure Dental Center website' },
   'cases.stamp': { ar:'تم الحل', en:'CASE CLOSED' },
   'cases.s4':    { ar:'قريبًا', en:'coming soon' },
   'cases.s5':    { ar:' مشروعك؟', en:'yours?' },
@@ -111,6 +116,11 @@ function applyLang(lang){
     const entry = I18N[el.getAttribute('data-i18n')];
     if (entry && entry[lang] != null) el.textContent = entry[lang];
   });
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+    const entry = I18N[el.getAttribute('data-i18n-alt')];
+    if (entry && entry[lang] != null) el.setAttribute('alt', entry[lang]);
+  });
+  langBtn.setAttribute('aria-pressed', String(lang === 'en'));
   requestAnimationFrame(drawThreads);
 }
 
