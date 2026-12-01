@@ -20,7 +20,7 @@ const I18N = {
   'work.kicker': { ar:'SELECTED WORK', en:'SELECTED WORK' },
   'work.title':  { ar:'مشاريع مختارة', en:'Selected work' },
   'work.sub':    { ar:'شغل حقيقي لعملاء حقيقيين — نتائج ممكن تتقاس.', en:'Real work for real clients — results you can measure.' },
-  'work.visit':  { ar:'زيارة الموقع', en:'Visit site' },
+  'work.visit':  { ar:'شوف المشروع لايف', en:'View live' },
   'work.hint':   { ar:'كمّل سكرول — المشاريع بتتحرك بالعرض ←', en:'Keep scrolling — the projects move sideways →' },
   'strip':       { ar:'من الفكرة للنشر · مواقع سريعة · نتائج حقيقية · SEO مظبوط ·', en:'IDEA TO LAUNCH · FAST SITES · REAL RESULTS · SOLID SEO ·' },
   'work.yours':    { ar:'مشروعك الجاي؟', en:'Your project next?' },
