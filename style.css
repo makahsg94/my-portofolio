@@ -205,3 +205,8 @@ html[dir="ltr"] .hpanel{direction:ltr}
 .hp-foot .cell-link{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:1rem;box-shadow:0 12px 26px -14px color-mix(in srgb,var(--acc) 70%,transparent);transition:transform .25s,box-shadow .25s}
 .hp-foot .cell-link:hover{transform:translateY(-2px);box-shadow:0 16px 30px -14px color-mix(in srgb,var(--acc) 80%,transparent)}
 .hp-foot .cell-link:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+/* keep the whole card (incl. the live button) inside one screen on desktop */
+@media (min-width:901px){
+  .hp-mock img{max-height:min(40vh,380px);object-fit:cover;object-position:top}
+  .htrack{padding-top:5rem;padding-bottom:2rem}
+}
